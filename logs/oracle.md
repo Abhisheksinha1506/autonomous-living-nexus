@@ -8244,3 +8244,11 @@
 
 ---
 
+## Oracle #1037 — 2026-11-29 01:05 UTC
+
+**Mood at time of prophecy**: Reflective
+
+> A question posed in Reflection #366 will go unanswered for exactly 7 days — and that silence will be the answer.
+
+---
+
