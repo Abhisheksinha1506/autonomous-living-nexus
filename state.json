@@ -109,17 +109,17 @@
       "timestamp": "2026-12-03T17:57:38.985603"
     }
   ],
-  "last_issue_generation": 1042,
+  "last_issue_generation": 1044,
   "last_discussion_generation": 1038,
   "last_wiki_generation": 1038,
   "last_pr_generation": 1038,
   "traffic_views": 0,
   "traffic_clones": 0,
-  "reflection_count": 368,
-  "evolution_count": 172,
-  "next_genome_version": 17,
+  "reflection_count": 369,
+  "evolution_count": 173,
+  "next_genome_version": 18,
   "genomes_survived": 6,
-  "genomes_died": 9,
+  "genomes_died": 10,
   "trial": {
     "version": 16,
     "start_gen": 1038,
