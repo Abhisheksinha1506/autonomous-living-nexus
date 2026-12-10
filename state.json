@@ -1,18 +1,13 @@
 {
-  "generation": 1057,
-  "total_memories": 1057,
+  "generation": 1058,
+  "total_memories": 1058,
   "total_issues": 2,
   "total_prs": 1,
   "total_wiki_entries": 1,
   "total_discussions": 1,
-  "mood": "curious",
-  "last_run": "2026-12-10T02:41:50.482586",
+  "mood": "vibrant",
+  "last_run": "2026-12-10T19:23:13.108169",
   "mood_history": [
-    {
-      "mood": "playful",
-      "generation": 1038,
-      "timestamp": "2026-11-29T13:05:18.009579"
-    },
     {
       "mood": "vibrant",
       "generation": 1039,
@@ -107,6 +102,11 @@
       "mood": "curious",
       "generation": 1057,
       "timestamp": "2026-12-10T02:41:50.482586"
+    },
+    {
+      "mood": "vibrant",
+      "generation": 1058,
+      "timestamp": "2026-12-10T19:23:13.108169"
     }
   ],
   "last_issue_generation": 1056,
@@ -121,31 +121,15 @@
   "genomes_survived": 6,
   "genomes_died": 11,
   "trial": {
-    "version": 17,
-    "start_gen": 1049,
-    "runs": 9,
-    "failed_runs": 9,
+    "version": 6,
+    "start_gen": 1058,
+    "runs": 1,
+    "failed_runs": 0,
     "moods": [
-      "serene",
-      "introspective",
-      "reflective",
-      "reflective",
-      "playful",
-      "serene",
-      "reflective",
-      "contemplative",
-      "curious"
+      "vibrant"
     ],
     "lines": [
-      2,
-      3,
-      4,
-      6,
-      7,
-      8,
-      9,
-      1,
-      2
+      6
     ]
   },
   "senses": {
@@ -153,7 +137,7 @@
     "forks": 0,
     "watchers": 0
   },
-  "last_heard_at": "2026-12-10T02:41:50Z",
+  "last_heard_at": "2026-12-10T19:23:13Z",
   "total_heard": 0,
   "best_fitness": 0.695
 }
