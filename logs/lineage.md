@@ -38,3 +38,5 @@
 | #1044 | v17 | 🌱 proposed from v6: `active_memory_lines` [1, 2, 3, 4, 5, 6, 7, 8, 9] → [1, 2, 3, 4, 6, 7, 8, 9], `mood_base.serene` 1 → 2, `reflection_max_age_days` 16 → 15 |
 | #1057 | v17 | 🥀 Genome v17 died — fitness 0.623 vs parent 0.67; reverting to v6 |
 | #1057 | v18 | 🌱 proposed from v6: `active_memory_lines` [1, 2, 3, 4, 5, 6, 7, 8, 9] → [0, 2, 3, 4, 5, 6, 7, 8, 9], `reflection_max_age_days` 16 → 13 |
+| #1064 | v18 | 🥀 Genome v18 died — fitness 0.642 vs parent 0.67; reverting to v6 |
+| #1064 | v19 | 🌱 proposed from v6: `sense_bias.night.introspective` 2 → 1 |
