@@ -40,3 +40,5 @@
 | #1057 | v18 | 🌱 proposed from v6: `active_memory_lines` [1, 2, 3, 4, 5, 6, 7, 8, 9] → [0, 2, 3, 4, 5, 6, 7, 8, 9], `reflection_max_age_days` 16 → 13 |
 | #1064 | v18 | 🥀 Genome v18 died — fitness 0.642 vs parent 0.67; reverting to v6 |
 | #1064 | v19 | 🌱 proposed from v6: `sense_bias.night.introspective` 2 → 1 |
+| #1071 | v19 | 🥀 Genome v19 died — fitness 0.522 vs parent 0.67; reverting to v6 |
+| #1071 | v20 | 🌱 proposed from v6: `evolution_every` 7 → 6, `reflection_every` 2 → 3 |

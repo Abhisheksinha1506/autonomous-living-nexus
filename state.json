@@ -116,10 +116,10 @@
   "traffic_views": 0,
   "traffic_clones": 0,
   "reflection_count": 382,
-  "evolution_count": 176,
-  "next_genome_version": 20,
+  "evolution_count": 177,
+  "next_genome_version": 21,
   "genomes_survived": 6,
-  "genomes_died": 12,
+  "genomes_died": 13,
   "trial": {
     "version": 19,
     "start_gen": 1069,
