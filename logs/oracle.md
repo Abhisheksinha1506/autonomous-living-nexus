@@ -8620,3 +8620,11 @@
 
 ---
 
+## Oracle #1084 — 2026-12-22 02:00 UTC
+
+**Mood at time of prophecy**: Introspective
+
+> A question posed in Reflection #389 will go unanswered for exactly 7 days — and that silence will be the answer.
+
+---
+
