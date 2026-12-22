@@ -42,3 +42,5 @@
 | #1064 | v19 | 🌱 proposed from v6: `sense_bias.night.introspective` 2 → 1 |
 | #1071 | v19 | 🥀 Genome v19 died — fitness 0.522 vs parent 0.67; reverting to v6 |
 | #1071 | v20 | 🌱 proposed from v6: `evolution_every` 7 → 6, `reflection_every` 2 → 3 |
+| #1086 | v20 | 🥀 Genome v20 died — fitness 0.638 vs parent 0.67; reverting to v6 |
+| #1086 | v21 | 🌱 proposed from v6: `evolution_every` 7 → 6, `reflection_every` 2 → 3 |
