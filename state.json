@@ -109,13 +109,13 @@
       "timestamp": "2026-12-25T15:34:10.559250"
     }
   ],
-  "last_issue_generation": 1092,
+  "last_issue_generation": 1095,
   "last_discussion_generation": 1092,
   "last_wiki_generation": 1092,
   "last_pr_generation": 1092,
   "traffic_views": 0,
   "traffic_clones": 0,
-  "reflection_count": 392,
+  "reflection_count": 393,
   "evolution_count": 181,
   "next_genome_version": 22,
   "genomes_survived": 6,
@@ -124,7 +124,7 @@
     "version": 21,
     "start_gen": 1093,
     "runs": 3,
-    "failed_runs": 2,
+    "failed_runs": 3,
     "moods": [
       "serene",
       "contemplative",
