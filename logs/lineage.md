@@ -44,3 +44,5 @@
 | #1071 | v20 | 🌱 proposed from v6: `evolution_every` 7 → 6, `reflection_every` 2 → 3 |
 | #1086 | v20 | 🥀 Genome v20 died — fitness 0.638 vs parent 0.67; reverting to v6 |
 | #1086 | v21 | 🌱 proposed from v6: `evolution_every` 7 → 6, `reflection_every` 2 → 3 |
+| #1098 | v21 | 🥀 Genome v21 died — fitness 0.65 vs parent 0.67; reverting to v6 |
+| #1098 | v22 | 🌱 proposed from v6: `active_oracle_templates` [0, 1, 3, 4, 5, 6, 7, 8, 9] → [0, 3, 4, 5, 7, 8, 9], `evolution_every` 7 → 8 |
