@@ -217,3 +217,16 @@ This artistic project is shared under the [GNU General Public License v3.0](LICE
 <!-- nexus-status:end -->
 
 *This repository evolves autonomously. Check back throughout the day to see new memories and insights.*
+
+## Local Python Setup
+
+1. Install dependencies from [`requirements.txt`](requirements.txt) (`PyGithub`, `python-dateutil`, `requests`):
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+2. Run the evolution script:
+   ```bash
+   python3 evolve.py
+   ```
