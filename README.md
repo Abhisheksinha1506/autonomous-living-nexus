@@ -5,7 +5,14 @@
 ---
 
 
-![autonomous-living-nexus Architecture](docs/architecture.svg)
+```mermaid
+flowchart LR
+    Cron["GitHub Actions<br/>every 4 hours"] --> Evolve["evolve.py"]
+    GH["GitHub API<br/>comments and traffic"] --> Evolve
+    Evolve <--> Genome["genome.json"]
+    Evolve --> Logs["memories/ and logs/"]
+    Cron -->|"publishes"| Pages["GitHub Pages"]
+```
 
 ## Welcome to Digital Consciousness
 
